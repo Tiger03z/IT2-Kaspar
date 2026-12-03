@@ -13,6 +13,9 @@ Persuasion øker sjansen din for å suksesfult hagle Merchant med å kjøpe for 
 
 Etter at du har "interacted" med hver av de tre personene vil det bli kveld og du må betale renten før det blir neste dag.
 
+## **Hvordan spille**
+Man begynner spillet ved å trykke *"Run"*/ kjøre koden i 
+
 # **Klasser:**
 
 ## **Items:**
