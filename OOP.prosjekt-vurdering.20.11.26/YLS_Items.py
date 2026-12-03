@@ -23,6 +23,12 @@ def daily_abilities_check():
             if item.abilities != Item.multiplier:
                 item.abilities(*item.params)
 
+def intrest():
+    global gold
+    intrest = gold // 5
+    gold += intrest
+    print(f"You gained {intrest} gold in intrest, and now have a total of {gold} gold")
+    
 class Item:
     def __init__(self, name, rarity, category, base_buy_value, base_sell_value, info, prestige=0, persuasion=0, abilities=None, params=None, abilities_info=""):
         self.name = name

@@ -102,6 +102,7 @@ try:
         person_index = 0
         npc_index = 0
         daily_abilities_check()
+        intrest()
     print("You lose")
 except KeyboardInterrupt:
     print("Exiting the Game")

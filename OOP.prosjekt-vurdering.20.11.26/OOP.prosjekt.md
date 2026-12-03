@@ -1,9 +1,6 @@
 # **Your local shop**
-
-## **Gameplay:**
-
-## **Coreloop:**
-Du driver en liten sjappe hvor du seller og kjøper ulike gjenstander for å kunne betale renten din.
+# **Gameplay / Coreloop:**
+Du driver en liten sjappe hvor du seller og kjøper ulike gjenstander for å kunne betale den økende renten din.
 
 Du starter med 10 gold og renten øker med hver dag som går helt til du ikke greier å betale den mer. Spillet slutter når du ikke har nok penger til å tilbake renten,
 
@@ -11,9 +8,66 @@ Hver dag vil det komme 3 personer til sjappen din en etter en og gi deg ulike ti
 Personen kan enten være en Merchant, Costumers, Buisnessman.
 Når du seller og kjøper ulike items kan du velge hvor mye du har lyst til å selge eller kjøpe den for, i håp om at personen velger å akseptere prisen du har valgt.
 Man kan øke denne sjansen ved å ha ulike items som øker prestige og persusajon i inventoryet sitt.
+Prestige øker sjansen din for å kunne suksesfult hagle Costumers med å selge for høyere priser.
+Persuasion øker sjansen din for å suksesfult hagle Merchant med å kjøpe for lavere priser.
+
 Etter at du har "interacted" med hver av de tre personene vil det bli kveld og du må betale renten før det blir neste dag.
 
-### **NPCs**
+# **Klasser:**
+
+## **Items:**
+
+
+**Atributer:**
+*name*
+Navnet til Itemet
+
+*rarity*
+Hvilken sjeldenhet Itemet har. Itemet kan enten være enten common, uncommon, rare eller legendary
+common 50% sjanse
+uncommon 30% sjanse
+rare 15 % sjanse
+legendary 5% sjanse
+
+*category*
+Forteller hvilke kategori itemet er i.
+Items kan være en av disse kategoriene:
+Furniture
+Clothing
+Gear
+Tech
+Food
+
+*base_buy_value*
+Forteller hvor mye NPCsene har lyst til å selge deg itemet for
+
+*base_sell_value*
+Forteller hvor mye NPCsene har lyst til at du skal selge itemet til de for
+
+*info*
+Litt informasjon/lore om itemet 
+
+*prestige*
+Forteller hvor mye av staten prestige blir økt av å ha itemet i invetoryet ditt 
+
+*persuasion*
+Forteller hvor mye av staten persuasion blir økt av å ha itemet i invetoryet ditt 
+
+*abilities*
+
+*params*
+
+*abilities_info*
+
+
+
+
+## **NPCs**
+**Atributer:**
+name som r.choice(names)
+obsession som r.choice(Obsession)
+Obsession er en liste av alle katogoriene til items
+
 NPCene blir puttet i tre grupper:
 **Merchants**: de har lyst til å selge deg noe.
 **Costumers**: de vil kjøpe ting fra deg.
@@ -22,41 +76,7 @@ NPCene blir puttet i tre grupper:
 prestige øker sjansen din for å overselle
 persuasion øker sjansen din for å underbuye
 
-### **Items:**
-
-**Itemstats**
-Alle items har en base-sellvalue og en base-buyvalue.
-Items kan også ha en prestige stat eller en persuasion stat.
-I tillegg er det noen Items som har abilities
-
-**Raritys:**
-commen, uncommen, rare, legendary
-commen 50% sjanse
-uncommen 30% sjanse
-rare 15 % sjanse
-legendary 5% sjanse
-
-**Item classes:**
-*Furniture*
-*Clothing*
-*Gear*
-*Tech*
-*Food*
-
 **Liste av ulike items(utdatert):**
-
-**Commen items:**
-*Old-Chair* 'Furniture' - Buy: 3g - sell: 2g
-
-**Uncommen items:**
-*SnowGlobe* 'Furniture' - Buy: 4g - sell: 2g - Info: Øker sell value med 1g per dag som går
-
-**Rare items:**
-*Fedora* 'Clothing' - Buy: 10g - sell: 6g - persuasion 25
-*Life-sized SnowGlobe* 'Furniture' - Buy: 10g - sell: 6g - Info: Øker sell value med 3g per dag som går
-
-**Legendary items:**
-*Cactus* 'Furniture' - Buy: 20g - sell: 14g - prestige 50 - Info: 
 
 
 # **Krav til spillet**
