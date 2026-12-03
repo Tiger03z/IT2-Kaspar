@@ -36,14 +36,11 @@ Press 0: to exit stats\n""")
         else:
             print("Invalid input")
 
-NPCs = [
-    Merchant(), Customer(), Businessman()
-]
+
 # r.choice([Businessman(),Merchant(), Customer()]
 
 def npc_action(npc):
     if type(npc) == Merchant:
-        npc.merchant_inventory()
         npc.buy()
     elif type(npc) == Customer:
         npc.sell()
@@ -71,6 +68,7 @@ rent = 2
 rent_paid = True
 try:
     while rent_paid == True:
+        NPCs = [Merchant(), Customer(), Businessman()]
         print(f"""Its day {day} of owning the shop and the rent is now {rent} gold.
     there is 3 new people standing outside the shop""")
         while True:
@@ -83,9 +81,14 @@ try:
                     npc_action(npc)
                 elif shop_action == "0":
                     view_stats()
+                    person_index -= 1
+                    npc_index -= 1
                 else:
-                    print("Invalid input")   
-                person_index += 1 
+                    print("Invalid input")
+                    person_index -= 1 
+                    npc_index -= 1  
+                person_index += 1
+                npc_index += 1
             else:
                 print("Theres no more Customers")
                 break
